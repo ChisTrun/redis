@@ -1,12 +1,12 @@
-module github.com/chistrun/redis
+module github.com/ChisTrun/redis
 
 go 1.24.4
 
 require (
-	github.com/ChisTrun/logger v0.0.0-20250810115018-2248d59e8b89
-	github.com/chistrun/carbon v0.0.0-20250810150458-736784396fea
+	github.com/ChisTrun/carbon v1.0.2
+	github.com/ChisTrun/logger v1.0.2
 	github.com/envoyproxy/protoc-gen-validate v1.2.1
-	github.com/redis/go-redis/v9 v9.12.0
+	github.com/redis/go-redis/v9 v9.7.3
 	google.golang.org/protobuf v1.36.7
 	gopkg.in/DataDog/dd-trace-go.v1 v1.74.3
 )

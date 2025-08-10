@@ -8,8 +8,8 @@ import (
 	redis "github.com/redis/go-redis/v9"
 	redistrace "gopkg.in/DataDog/dd-trace-go.v1/contrib/redis/go-redis.v9"
 
-	"github.com/chistrun/carbon/pkg/tls"
-	api "github.com/chistrun/redis/api"
+	"github.com/ChisTrun/carbon/pkg/tls"
+	api "github.com/ChisTrun/redis/api"
 )
 
 func New(config *api.Redis, opts ...Option) (*redis.Client, error) {

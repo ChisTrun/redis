@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package greyhole.redis;
 
-option go_package = "github.com/chistrun/redis/api;redis";
+option go_package = "github.com/ChisTrun/redis/api;redis";
 
 import "validate/validate.proto";
 import "carbon/api/carbon.proto";

@@ -8,7 +8,7 @@ package redis
 
 import (
 	_ "github.com/envoyproxy/protoc-gen-validate/validate"
-	api "github.com/chistrun/carbon/api"
+	api "github.com/ChisTrun/carbon/api"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"
